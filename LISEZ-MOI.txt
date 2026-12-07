@@ -1,0 +1,7 @@
+STRUCTURE DU SITE
+  index.html   -> la page (ne pas modifier)
+  profile.js   -> VOS INFORMATIONS (téléphone, liens, adresse, horaires...)
+  logo.jpg     -> votre logo / photo de profil (à ajouter, carré)
+  photos/      -> vos photos de réalisations (1.jpg ... 6.jpg)
+
+Envoyez tout le dossier sur votre hébergement (même niveau de dossier).
