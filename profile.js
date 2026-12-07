@@ -24,9 +24,9 @@ const P = {
     en:"Hello, I would like more information about your creations.",
     ar:"مرحبا، أريد المزيد من المعلومات حول إبداعاتكم."
   },
-  instagram: "https://instagram.com/creation_dar_laaroussa",
-  facebook:  "https://www.facebook.com/",             // à remplacer par le lien de la page
-  tiktok:    "https://www.tiktok.com/",               // à remplacer par le lien du compte
+  instagram: "https://www.instagram.com/creation_dar_laaroussa?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw==",
+  facebook:  "https://www.facebook.com/share/18vRhH8sfD//",             // à remplacer par le lien de la page
+  tiktok:    "https://www.tiktok.com/@boutique.el.yassm?_r=1&_t=ZS-9C1aD9SwsPB/",               // à remplacer par le lien du compte
 
   adresse:   {fr:"Tunisie", en:"Tunisia", ar:"تونس"},  // mettre l’adresse complète
   horaires:  {fr:"Lun – Sam · 9h – 18h", en:"Mon – Sat · 9am – 6pm", ar:"الإثنين – السبت · 9 ص – 6 م"},
